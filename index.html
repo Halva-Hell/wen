@@ -1,0 +1,202 @@
+<title>С Новым 2027 годом</title>
+<meta name="claude:search" content="Новогодняя открытка в формате историй: букет из символов, поздравление, тёплые воспоминания из переписки и обещания на 2027 год. Листается нажатием или свайпом.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Nunito:wght@600;800&display=swap">
+<style>
+/* одна колонка-"история": полоски сверху, бумажная карточка, меню разделов снизу */
+:root{--paper:#fffdf6;--ink:#1c1b19;--red:#ff4d3d;--blue:#1661f0;--sun:#f4b400;--sky:#069bec;--lilac:#d77bdc;--night:#16233f;color-scheme:light}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--red);transition:background .5s;font:600 16px/1.45 Nunito,system-ui,sans-serif;color:var(--ink);display:flex;justify-content:center;overflow:hidden}
+#app{width:100%;max-width:460px;height:100%;display:flex;flex-direction:column;gap:10px;padding:10px 16px}
+#bars{display:flex;gap:4px}
+#bars i{flex:1;height:4px;border-radius:4px;background:#ffffff66;overflow:hidden}
+#bars b{display:block;height:100%;width:0;background:#fff}
+#card{flex:1;min-height:0;background:var(--paper);border-radius:26px;box-shadow:0 14px 34px #0004;position:relative;overflow:hidden;touch-action:pan-y}
+.s{position:absolute;inset:0;overflow-y:auto;padding:26px 22px;display:flex;flex-direction:column;gap:14px;animation:in .45s ease}
+@keyframes in{from{transform:translateY(24px) rotate(1.5deg);opacity:.3}}
+h1,h2{font-family:Unbounded,system-ui,sans-serif;margin:0;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(28px,9vw,40px);font-weight:800}
+h2{font-size:clamp(21px,6.5vw,28px);font-weight:800}
+p{margin:0}
+.k{color:var(--red);font-weight:800;font-size:14px}
+.m{max-width:85%;padding:9px 14px;border-radius:18px;background:#ecebe6;align-self:flex-start;border-bottom-left-radius:5px}
+.m.me{align-self:flex-end;background:var(--blue);color:#fff;border-radius:18px 18px 5px 18px}
+.m small{display:block;font-size:11px;opacity:.65}
+.row{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.row .opt{padding:8px 12px}.q .res{font-size:14px}.m em{display:block;font-style:normal;font-size:12px;border-left:3px solid currentColor;padding-left:7px;margin-bottom:4px;opacity:.7}.s>*{flex-shrink:0}.s canvas{flex-shrink:1}
+#card{cursor:pointer;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;margin-top:8px}
+button{-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:transform .15s}button:active{transform:scale(.94)}
+#app{height:100dvh;position:relative}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+#garland{position:absolute;left:18px;right:18px;top:calc(18px);display:flex;justify-content:space-between;z-index:4;pointer-events:none;border-top:2px solid #2c5b45}
+#garland i{width:9px;height:13px;border-radius:50% 50% 60% 60%;background:var(--c);box-shadow:0 0 10px 3px var(--c);animation:blink 1.6s infinite alternate;animation-delay:var(--d)}
+@keyframes blink{to{opacity:.35;box-shadow:0 0 3px 0 var(--c)}}
+.s>*{animation:up .7s cubic-bezier(.2,1.3,.4,1) both;animation-delay:calc(var(--n)*.13s)}
+@keyframes up{from{opacity:0;translate:0 26px;scale:.92}}
+.tree{width:min(58%,200px);align-self:center;flex:none;filter:drop-shadow(0 8px 12px #0003)}
+.lamp{animation:twinkle 1.2s infinite alternate}@keyframes twinkle{to{opacity:.25}}
+.count{text-align:center;font:800 17px Unbounded,system-ui,sans-serif;color:#8e1431;font-variant-numeric:tabular-nums}
+.big{animation:none!important}
+h1{background:linear-gradient(100deg,#8e1431,#d9243f,#c8901a,#8e1431);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+h1{animation:up .7s both,shine 5s linear infinite!important}@keyframes shine{to{background-position:-300% 0}}
+@media(prefers-reduced-motion:reduce){.s *,#garland i,.lamp{animation:none!important}}
+.cover{justify-content:center;align-items:center;text-align:center;gap:28px}.cover .big{align-self:stretch}
+#thanks{position:fixed;inset:0;width:100%;z-index:4;border-radius:0;background:#8e1431;color:#fff;font:800 clamp(30px,10vw,46px)/1.3 Unbounded,system-ui,sans-serif;padding:24px;cursor:pointer;animation:fade .8s ease;-webkit-tap-highlight-color:transparent}
+#thanks:active{transform:none}@keyframes fade{from{opacity:0}}
+.stamp{align-self:center;border:3px solid var(--blue);color:var(--blue);border-radius:12px;padding:8px 16px;font:800 17px Unbounded,sans-serif;transform:rotate(-6deg);text-align:center;margin-top:auto}
+button{font:800 16px Nunito,system-ui,sans-serif;cursor:pointer;border:0;border-radius:99px;color:var(--ink)}
+button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.big{background:var(--red);color:#fff;padding:15px 24px}
+.opt{background:none;border:2px solid var(--red);border-radius:16px;padding:12px 16px;text-align:left}
+.opt.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.boxes{display:flex;gap:5px}
+.boxes span{width:34px;height:44px;border:2px solid var(--red);border-radius:12px;display:grid;place-items:center;font:800 17px Unbounded,sans-serif}
+.s canvas{width:100%;flex:1;min-height:0;object-fit:contain}
+.dark{background:var(--night);color:#fff}
+nav{display:flex;gap:4px}
+nav button{flex:auto;min-width:0;background:#fffdf6;padding:9px 0;font-size:12px;letter-spacing:-.2px}
+nav button.arrow{flex:0 0 34px;font-size:18px}
+@media(prefers-reduced-motion:reduce){.s{animation:none}}
+</style>
+<canvas id="fx" aria-hidden="true"></canvas>
+<button id="thanks" hidden><span>Спасибо,<br>что ты есть<br><br>С Новым годом!</span></button>
+<div id="app">
+<div id="bars"></div>
+<main id="card" aria-live="polite"></main>
+</div>
+<script>
+const m=(t,time,me)=>`<div class="m${me?' me':''}">${t}<small>${time}</small></div>`;
+// me = сообщения дарителя
+const S=[
+{bg:'#0f2147',c:'cover',h:`<h1>Экзамен по нашему 2026</h1><div class="boxes">${[...'ДЛЯ'].map(c=>`<span>${c}</span>`).join('')}<span style="border:0"></span>${[...'ТЕБЯ'].map(c=>`<span>${c}</span>`).join('')}</div><button class="big" data-d="1">Открыть подарок</button>`},
+{bg:'#0b1533',c:'dark',t:20,h:`<h2>Это тебе</h2><canvas id="rose" width="660" height="870" role="img" aria-label="Букет роз из символов"></canvas><p style="text-align:center">Этот букет не завянет</p>`},
+{bg:'#8e1431',t:32,h:`<p class="k">Поздравление</p><h1>С Новым годом!</h1><p>Желаю тебе, чтобы этот год был наполнен приятными моментами, новыми возможностями и достижениями. Пусть всё задуманное постепенно воплощается в жизнь, учёба приносит хорошие результаты, а любые трудности оказываются преодолимыми.</p><p>Желаю тебе больше уверенности в себе, спокойствия и поводов для радости. Оставайся такой же доброй, искренней и замечательной.</p><p>Пусть рядом всегда будут хорошие люди, а впереди ждёт много интересного и прекрасного. Не забывай радовать себя и находить время для того, что делает тебя счастливой.</p><p>Береги себя и помни, что я всегда рядом, несмотря ни на что.</p>`},
+{bg:'#14523f',t:11,h:`<p class="k">Момент 1 · 13 ноября</p><h2>Как выяснилось, кто управляет моим разумом</h2>${m('Ты черт возьми когда в мою голову поролезла?','23:53',1)}${m('я червь','23:53')}${m('я управляю твоим разумом','23:53')}${m('Я являюсь узником ваших манипуляций','23:55',1)}<div class="stamp">Дело раскрыто</div>`},
+{bg:'#3b2470',t:0,h:`<p class="k">Момент 2 · вопросы на экзамене</p><h2>Помню ли я?</h2><div class="q"><p><b>Твоё любимое блюдо?</b></p><div class="row"><button class="opt" data-a="0">Пицца</button><button class="opt" data-a="1">Крошка-картошка</button><button class="opt" data-a="0">Суши</button></div><p class="res"></p></div><div class="q"><p><b>Где ты хотела отдыхать?</b></p><div class="row"><button class="opt" data-a="1">Бали</button><button class="opt" data-a="0">Мальдивы</button><button class="opt" data-a="0">Лес</button></div><p class="res"></p></div><div class="q"><p><b>Где ты хотела жить?</b></p><div class="row"><button class="opt" data-a="0">Москва</button><button class="opt" data-a="0">Турция</button><button class="opt" data-a="1">Италия</button></div><p class="res"></p></div>`},
+{bg:'#8e1431',t:9,h:`<p class="k">Момент 3</p><h1>До часу ночи</h1>${m('Мы опять говорили почти до часу ночи','00:17',1)}${m('ага','00:18')}${m('Это уже как привычка','00:18',1)}${m('да время летит просто','00:18')}<div class="stamp">Хорошая привычка</div>`},
+{bg:'#14523f',t:9,h:`<p class="k">Момент 4 · 30 декабря</p><h2>Настроение поднято</h2>${m('я что нибудь придумаю','19:21')}${m('Вот кто умеет поднять мне настроение, так это ты','19:15',1)}${m('хоть что то могу','19:16')}<p>И это совсем не «хоть что-то». Это много.</p>`},
+{bg:'#0f2147',t:0,h:`<p class="k">19 ноября</p><h2>Важные сообщения</h2>${m('<em>Вот и все мои условия</em>Ты принимаешь мои условия?','1:35',1)}${m('ахах','1:36')}${m('конечно','1:36')}${m('а я пока не знаю своих условий','1:38')}${m('<em>а я пока не знаю своих условий</em>Я буду их ждать','1:38',1)}${m('Как и твое желание','1:38',1)}${m('Я сделаю все, чтобы ты не пожалела о своем выборе','1:39',1)}${m('спасибо','1:39')}<div class="stamp">Я всё ещё жду</div>`},
+{bg:'#8e1431',t:0,h:`<p class="k">Последнее задание</p><h2>В новом году мы обещаем…</h2><p>Закрась всё, что подходит</p>${['стать лучше','вовремя отдыхать','никогда не сдаваться','не скрывать проблемы','тянуться за лучшей жизнью'].map(x=>`<button class="opt" data-p>${x}</button>`).join('')}<p id="nope" role="alert" style="margin-top:auto;min-height:1.5em;text-align:center;font-weight:800;color:#d9243f"></p><button class="big" data-next>Далее</button>`}
+];
+const card=document.getElementById('card'),bars=document.getElementById('bars'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+bars.innerHTML='<i><b></b></i>'.repeat(S.length);
+let i=0,time=0,last=0,hold=false,raf;
+function go(n){
+ n=Math.max(0,Math.min(S.length-1,n));if(n===i&&card.firstChild)return;i=n;time=0;cancelAnimationFrame(raf);
+ const s=S[i];card.innerHTML=`<section class="s ${s.c||''}">${s.h}</section>`;
+ document.body.style.background=s.bg;
+ [...bars.children].forEach((e,k)=>e.firstChild.style.width=k<i?'100%':'0');
+ [...card.firstChild.children].forEach((e,k)=>e.style.setProperty('--n',k));
+ if(i===1)bouquet();
+ if(i===S.length-1)party(7);
+ countdown();
+}
+function tick(now){
+ const s=S[i],dt=Math.min(.1,(now-last)/1000);last=now;
+ if(s.t&&!hold){time+=dt;bars.children[i].firstChild.style.width=Math.min(100,time/s.t*100)+'%';if(time>=s.t)go(i+1)}
+ requestAnimationFrame(tick)
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');
+ if(b){
+  if('next' in b.dataset){const no=document.getElementById('nope');
+   if(!card.querySelector('.opt.on')){no.textContent='Нет, так не пойдёт';no.animate([{translate:'0'},{translate:'-8px'},{translate:'8px'},{translate:'0'}],300);return}
+   thanks.hidden=false;thanks.focus();party(5)}
+  else if(b.dataset.go!==undefined)go(+b.dataset.go);
+  else if(b.dataset.d)go(i+ +b.dataset.d);
+  else if(b.dataset.a!==undefined){const ok=b.dataset.a==='1';b.classList.add('on');b.closest('.q').querySelector('.res').textContent=ok?'Верно ✓':'Мимо. Попробуй ещё раз.'}
+  else if('p' in b.dataset){b.classList.toggle('on');if(b.classList.contains('on'))party(2);document.getElementById('nope').textContent='';}
+  return}
+ if(swiped){swiped=false;return}
+ if(card.contains(e.target)){const r=card.getBoundingClientRect();go(i+((e.clientX-r.left)<r.width*.3?-1:1))}
+});
+let x=0,y=0,down=0,swiped=false;
+card.addEventListener('pointerdown',e=>{x=e.clientX;y=e.clientY;down=Date.now();hold=true;swiped=false});
+addEventListener('pointerup',e=>{if(!hold)return;hold=false;const dx=e.clientX-x,dy=e.clientY-y;
+ if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){swiped=true;go(i+(dx<0?1:-1))}else if(Date.now()-down>350||Math.abs(dy)>12)swiped=true});
+addEventListener('pointercancel',()=>hold=false);
+const thanks=document.getElementById('thanks');
+thanks.onclick=e=>{e.stopPropagation();thanks.hidden=true};
+addEventListener('keydown',e=>{if(!thanks.hidden)return;if(e.key==='ArrowRight')go(i+1);if(e.key==='ArrowLeft')go(i-1)});
+
+/* собственный букет: рисуем картину слоями и переводим её в символы */
+function bouquet(){
+ const c=document.getElementById('rose'),g=c.getContext('2d'),W=660,H=870,cw=7,ch=10,cells=new Map();
+ const off=document.createElement('canvas');off.width=W;off.height=H;const o=off.getContext('2d',{willReadFrequently:true});
+ let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+ function layer(t,d,paint){
+  o.clearRect(0,0,W,H);o.save();paint();o.restore();const p=o.getImageData(0,0,W,H).data;
+  const lum=(x,y)=>{const k=(y*W+x)*4;return p[k+3]<90?0:.3*p[k]+.59*p[k+1]+.11*p[k+2]};
+  for(let y=ch;y<H-ch;y+=ch)for(let x=cw;x<W-cw;x+=cw){const k=(y*W+x)*4;if(p[k+3]<90)continue;
+   const gx=lum(x+4,y)-lum(x-4,y),gy=lum(x,y+5)-lum(x,y-5),l=lum(x,y);
+   let q=' .:-=+*o%&#@'[Math.max(2,Math.min(11,Math.floor(l/17)))];
+   if(Math.hypot(gx,gy)>55){const a=(Math.atan2(gy,gx)*180/Math.PI+180)%180;q=a<22||a>=158?'|':a<67?'/':a<112?'=':'\\'}
+   cells.set(x+','+y,{x,y,q,col:`rgb(${p[k]},${p[k+1]},${p[k+2]})`,t:t+rnd()*d})}
+ }
+ function leaf(x,y,a,L,col){o.translate(x,y);o.rotate(a);const gr=o.createLinearGradient(0,-L/3,0,L/3);gr.addColorStop(0,'#8be38f');gr.addColorStop(.5,col);gr.addColorStop(1,'#1d6b45');
+  o.fillStyle=gr;o.beginPath();o.moveTo(0,0);o.quadraticCurveTo(L*.45,-L*.42,L,0);o.quadraticCurveTo(L*.45,L*.42,0,0);o.fill();
+  o.strokeStyle='#c8f5b8';o.lineWidth=3;o.beginPath();o.moveTo(0,0);o.lineTo(L*.85,0);o.stroke()}
+ function rose(x,y,R,h,s){o.translate(x,y);o.fillStyle='#16233f';o.beginPath();o.arc(0,0,R+7,0,7);o.fill();
+  const petal=(a,r,w,light)=>{o.save();o.rotate(a);const gr=o.createRadialGradient(0,0,r*.2,0,0,r);
+   gr.addColorStop(0,`hsl(${h},${s}%,${light*.35}%)`);gr.addColorStop(.6,`hsl(${h},${s}%,${light}%)`);gr.addColorStop(1,`hsl(${h},100%,${Math.min(90,light+28)}%)`);
+   o.fillStyle=gr;o.beginPath();o.moveTo(0,0);o.bezierCurveTo(r*.25,-r*w,r*1.05,-r*w*.9,r,-r*.12);o.quadraticCurveTo(r*1.08,0,r,r*.12);o.bezierCurveTo(r*1.05,r*w*.9,r*.25,r*w,0,0);o.fill();
+   o.strokeStyle=`hsl(${h},100%,88%)`;o.lineWidth=6;o.stroke();o.restore()};
+  const turn=rnd()*6;
+  for(let k=0;k<6;k++)petal(turn+k*1.047,R,.68,52);
+  for(let k=0;k<5;k++)petal(turn+.6+k*1.257,R*.74,.7,58);
+  for(let k=0;k<4;k++)petal(turn+1.1+k*1.571,R*.52,.75,50);
+  o.lineCap='round';for(let k=0;k<5;k++){o.strokeStyle=`hsl(${h},${s}%,${k%2?28:72}%)`;o.lineWidth=5;o.beginPath();o.arc((k%2?2:-2),0,R*(.34-k*.06),turn+k*1.9,turn+k*1.9+4);o.stroke()}
+ }
+ const R=[[330,120,92,352,90],[175,185,88,335,95],[485,185,88,14,95],[108,335,84,355,92],[552,335,84,338,92],[330,285,100,348,95],[210,420,90,12,92],[450,420,90,330,90]];
+ layer(0,1.5,()=>{o.strokeStyle='#3fae5a';o.lineWidth=9;R.forEach(([x,y])=>{o.beginPath();o.moveTo(330,660);o.quadraticCurveTo(330+(x-330)*.25,520,x,y);o.stroke()})});
+ for(let k=0;k<34;k++){const a=k/34*6.283,r=.8+rnd()*.25,x=330+Math.cos(a)*205*r,y=285+Math.sin(a)*185*r;
+  layer(.8+k*.03,.6,()=>leaf(x,y,a+rnd()-.5,66+rnd()*30,'#2f9e57'))}
+ [[255,200],[405,205],[180,295],[480,300],[340,350],[260,370],[400,380],[330,225]].forEach(([x,y])=>layer(1.6,.8,()=>leaf(x,y,rnd()*6,75,'#27834b')));
+ R.forEach(([x,y,r,h,s],n)=>layer(2.4+n*.55,.9,()=>rose(x,y,r,h,s)));
+ layer(8,1.6,()=>{for(let k=0;k<170;k++){const a=rnd()*6.283,r=.75+rnd()*.35,x=330+Math.cos(a)*285*r,y=285+Math.sin(a)*235*r;o.fillStyle=k%4?'#ffffff':'#ffd9e8';o.beginPath();o.arc(x,y,4+rnd()*4,0,7);o.fill()}});
+ const paper=(pts,c1,c2,t)=>layer(t,.9,()=>{const gr=o.createLinearGradient(pts[0][0],0,pts[2][0],0);gr.addColorStop(0,c1);gr.addColorStop(1,c2);o.fillStyle=gr;o.beginPath();pts.forEach(p=>o.lineTo(...p));o.fill();o.strokeStyle='#fff8e1';o.lineWidth=5;o.stroke()});
+ paper([[75,370],[235,465],[360,690],[290,690]],'#f6e7c1','#a98f5f',9.3);
+ paper([[585,370],[425,465],[300,690],[370,690]],'#f6e7c1','#a98f5f',9.5);
+ paper([[180,460],[330,510],[480,460],[370,665],[290,665]],'#c9ae78','#f3e2b8',9.8);
+ paper([[292,690],[368,690],[405,755],[255,755]],'#e8d5a6','#a98f5f',10);
+ layer(10.6,.8,()=>{o.fillStyle='#ffc533';o.strokeStyle='#fff0a8';o.lineWidth=5;
+  const P=d=>{const p=new Path2D(d);o.fill(p);o.stroke(p)};
+  P('M330 675C270 615 200 630 215 675C230 715 290 705 330 675Z');P('M330 675C390 615 460 630 445 675C430 715 370 705 330 675Z');
+  P('M320 680L265 790L292 778L305 800L340 685Z');P('M340 680L395 790L368 778L355 800L320 685Z');
+  o.beginPath();o.arc(330,677,20,0,7);o.fill();o.stroke()});
+ const list=[...cells.values()].sort((a,b)=>a.t-b.t);
+ const acc=document.createElement('canvas');acc.width=W;acc.height=H;const q=acc.getContext('2d');
+ q.textAlign='center';q.textBaseline='middle';q.font='bold 11px ui-monospace,Menlo,Consolas,monospace';
+ g.textAlign='center';g.textBaseline='middle';
+ let n=0;const start=performance.now();
+ (function draw(now){
+  const t=calm?99:(now-start)/1000;
+  while(n<list.length&&list[n].t<=t){const p=list[n++];q.fillStyle='#16233f';q.fillRect(p.x-3.5,p.y-5,7,10);q.globalAlpha=.62;q.fillStyle=p.col;q.fillRect(p.x-3.5,p.y-5,7,10);q.globalAlpha=1;q.fillStyle='#fff';q.globalAlpha=.3;q.fillText(p.q,p.x,p.y);q.fillStyle=p.col;q.globalAlpha=.7;q.fillText(p.q,p.x,p.y);q.globalAlpha=1}
+  g.clearRect(0,0,W,H);g.drawImage(acc,calm?0:Math.sin(t*1.2)*3,0);
+  if(t>10){g.font='bold 30px ui-monospace,Menlo,Consolas,monospace';g.fillStyle='#fff';g.fillText('С НОВЫМ ГОДОМ'.slice(0,Math.floor((t-10)*9)),330,848)}
+  if(!calm){g.font='18px ui-monospace,monospace';for(let k=0;k<22&&t>8;k++){g.fillStyle=k%2?'#ffd166':'#ff9ebb';g.globalAlpha=.4+.6*Math.abs(Math.sin(t*2+k));g.fillText(k%2?'✦':'*',(k*137+Math.sin(t+k)*20)%660,(k*97+t*30)%780)}g.globalAlpha=1}
+  if(i===1&&c.isConnected)raf=requestAnimationFrame(draw)
+ })(start);
+}
+/* гирлянда, снег и салют */
+function countdown(){const e=document.getElementById('left');if(!e)return;const d=new Date(2027,0,1)-Date.now(),p=n=>String(Math.floor(n)).padStart(2,'0');
+ e.textContent=d>0?`До Нового года ${p(d/36e5)}:${p(d/6e4%60)}:${p(d/1e3%60)}`:'С Новым 2027 годом! 🎄'}
+let toParty=Date.now()<+new Date(2027,0,1);
+setInterval(()=>{countdown();if(toParty&&Date.now()>=+new Date(2027,0,1)){toParty=false;party(12)}},1000);
+const fx=document.getElementById('fx'),f=fx.getContext('2d'),sparks=[];
+function size(){const k=Math.min(2,devicePixelRatio||1);fx.width=innerWidth*k;fx.height=innerHeight*k;f.setTransform(k,0,0,k,0,0)}
+size();addEventListener('resize',size);
+const snow=Array.from({length:70},()=>({x:Math.random(),y:Math.random(),r:1+Math.random()*2.6,v:.03+Math.random()*.07,p:Math.random()*7}));
+function burst(x,y){const h=[45,0,200,330,130][Math.random()*5|0];for(let k=0;k<46;k++){const a=k/46*6.283,v=50+Math.random()*110;sparks.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,life:1.5,h})}}
+function party(n){if(calm)return;for(let k=0;k<n;k++)setTimeout(()=>burst(innerWidth*(.15+Math.random()*.7),innerHeight*(.12+Math.random()*.4)),k*450)}
+let before=performance.now();
+if(!calm)(function fall(now){
+ const dt=Math.min(.05,(now-before)/1000);before=now;const w=innerWidth,h=innerHeight;f.clearRect(0,0,w,h);
+ f.fillStyle='#fff';f.strokeStyle='#7fa8e8aa';f.lineWidth=1;
+ for(const p of snow){p.y=(p.y+p.v*dt)%1;f.beginPath();f.arc(p.x*w+Math.sin(now/900+p.p)*14,p.y*h,p.r,0,7);f.fill();f.stroke()}
+ for(let k=sparks.length-1;k>=0;k--){const p=sparks[k];p.life-=dt;if(p.life<=0){sparks.splice(k,1);continue}p.vy+=60*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.vx*=.98;f.fillStyle=`hsla(${p.h},95%,58%,${Math.min(1,p.life)})`;f.beginPath();f.arc(p.x,p.y,2.4,0,7);f.fill()}
+ requestAnimationFrame(fall)
+})(before);
+go(0);requestAnimationFrame(t=>{last=t;tick(t)});
+</script>
